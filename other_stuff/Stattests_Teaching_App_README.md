@@ -37,8 +37,8 @@ The app is also hosted on shinyapps.io and on onrender.com, so you can try the a
 Note: Both, shinyapps.io and onrender.com have usage limits. Just try the other one if one of them us not accessible. They are identical.
 
 
-[epiapps.shinyapps.io/Stattests_Teaching_App/](https://epiapps.shinyapps.io/Stattests_Teaching_App/)
-[[Stattests app at onrender.com](https://stattests-teaching-app.onrender.com/)](https://stattests-teaching-app.onrender.com/)
+https://epiapps.shinyapps.io/Stattests_Teaching_App/
+https://stattests-teaching-app.onrender.com/
 
 ## Explore the five tabs
 
